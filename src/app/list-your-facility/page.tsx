@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/InquiryForm";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "List your facility",
   description: "Ask to add a US co-packer or food innovation center, or request featured placement.",
   alternates: { canonical: "/list-your-facility" },
+  ...pageSocial({
+    title: "List your facility",
+    description: "Ask to add a US co-packer or food innovation center, or request featured placement.",
+    path: "/list-your-facility",
+  }),
 };
 
 export default function ListFacilityPage() {

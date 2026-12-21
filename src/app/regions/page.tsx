@@ -3,11 +3,17 @@ import Link from "next/link";
 import { facilitiesInRegion } from "@/lib/catalog";
 import { REGION_LABELS } from "@/lib/labels";
 import { REGION_IDS } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "Co-packers by region",
   description: "Browse small-batch US co-packers by Northeast, Midwest, South, and West.",
   alternates: { canonical: "/regions" },
+  ...pageSocial({
+    title: "Co-packers by region",
+    description: "Browse small-batch US co-packers by Northeast, Midwest, South, and West.",
+    path: "/regions",
+  }),
 };
 
 export default function RegionsPage() {

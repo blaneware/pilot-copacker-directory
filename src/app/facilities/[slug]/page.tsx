@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ShopifyModule } from "@/components/ShopifyModule";
 import { getFacilities, getFacility } from "@/lib/catalog";
+import { pageSocial } from "@/lib/social";
 import {
   CERT_LABELS,
   FORMAT_LABELS,
@@ -23,10 +24,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const facility = getFacility(slug);
   if (!facility) return { title: "Facility not found" };
+  const title = `${facility.name} in ${facility.city}, ${facility.state}`;
+  const description = `${facility.summary} MOQ: ${facility.moq.display}. Last verified ${facility.lastVerified}.`;
   return {
-    title: `${facility.name} in ${facility.city}, ${facility.state}`,
-    description: `${facility.summary} MOQ: ${facility.moq.display}. Last verified ${facility.lastVerified}.`,
+    title,
+    description,
     alternates: { canonical: `/facilities/${facility.slug}` },
+    ...pageSocial({
+      title,
+      description,
+      path: `/facilities/${facility.slug}`,
+    }),
   };
 }
 

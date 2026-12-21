@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { LandingPage } from "@/components/LandingPage";
 import { facilitiesInState, listedStates } from "@/lib/catalog";
 import { STATE_NAMES, stateFromSlug } from "@/lib/labels";
+import { pageSocial } from "@/lib/social";
 
 type Props = { params: Promise<{ state: string }> };
 
@@ -14,10 +15,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { state } = await params;
   const code = stateFromSlug(state);
   if (!code) return { title: "State not found" };
+  const title = `Small-batch co-packers in ${STATE_NAMES[code]}`;
+  const description = `US co-packers and food innovation centers in ${STATE_NAMES[code]} that publish small-batch, pilot-run, or startup production details.`;
   return {
-    title: `Small-batch co-packers in ${STATE_NAMES[code]}`,
-    description: `US co-packers and food innovation centers in ${STATE_NAMES[code]} that publish small-batch, pilot-run, or startup production details.`,
+    title,
+    description,
     alternates: { canonical: `/states/${state}` },
+    ...pageSocial({ title, description, path: `/states/${state}` }),
   };
 }
 

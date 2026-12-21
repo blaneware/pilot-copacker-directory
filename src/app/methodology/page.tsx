@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import { getCatalog } from "@/lib/catalog";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "How listings are verified",
   description: "How this directory records co-packers, minimums, certifications, and last-verified dates.",
   alternates: { canonical: "/methodology" },
+  ...pageSocial({
+    title: "How listings are verified",
+    description: "How this directory records co-packers, minimums, certifications, and last-verified dates.",
+    path: "/methodology",
+  }),
 };
 
 export default function MethodologyPage() {
