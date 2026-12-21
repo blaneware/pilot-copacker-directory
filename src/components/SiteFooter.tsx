@@ -25,6 +25,10 @@ export function SiteFooter() {
           Data file updated {site.dataUpdated}. Listings are compiled from public facility pages and
           cited sources. This site does not place orders or guarantee capacity.
         </p>
+        <p className="fine">
+          Disclosure: Pilot Run may earn a commission from partner links such as Shopify, at no extra
+          cost to you.
+        </p>
       </div>
     </footer>
   );

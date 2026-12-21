@@ -23,6 +23,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
+      <head>
+        <meta
+          name="impact-site-verification"
+          {...({ value: "764922c0-9631-4ae1-9822-54d9e250a882" } as Record<string, string>)}
+        />
+      </head>
       <body>
         <a className="honeypot" href="#content">
           Skip to content
