@@ -7,6 +7,7 @@ import { REGION_IDS } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Co-packers by region",
   description: "Browse small-batch US co-packers by Northeast, Midwest, South, and West.",
+  alternates: { canonical: "/regions" },
 };
 
 export default function RegionsPage() {

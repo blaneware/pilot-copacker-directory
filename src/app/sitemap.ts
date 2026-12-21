@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/request-intro",
   ];
   return [
-    ...staticPaths.map((path) => ({ url: `${base}${path || "/"}` })),
+    ...staticPaths.map((path) => ({ url: `${base}${path}` })),
     ...getFacilities().map((facility) => ({ url: `${base}/facilities/${facility.slug}` })),
     ...listedStates().map((state) => ({ url: `${base}/states/${state.slug}` })),
     ...FORMAT_IDS.map((format) => ({ url: `${base}/formats/${format}` })),

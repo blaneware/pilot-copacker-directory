@@ -7,6 +7,7 @@ import { MOQ_TIER_IDS } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Co-packers by minimum order",
   description: "Browse co-packers by published minimum order tier, including pilot runs.",
+  alternates: { canonical: "/moq" },
 };
 
 export default function MoqIndexPage() {

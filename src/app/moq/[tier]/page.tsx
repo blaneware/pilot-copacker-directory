@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${label} co-packers`,
     description: `US co-packers and pilot facilities matching ${label.toLowerCase()}, based on published figures only.`,
+    alternates: { canonical: `/moq/${tier}` },
   };
 }
 

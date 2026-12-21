@@ -7,6 +7,7 @@ import { FORMAT_IDS } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Co-packers by product format",
   description: "Find small-batch co-packers for canned beverages, sauces, dry blends, snacks, baked goods, gummies, and frozen products.",
+  alternates: { canonical: "/formats" },
 };
 
 export default function FormatsPage() {

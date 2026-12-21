@@ -6,6 +6,7 @@ import { STATE_NAMES } from "@/lib/labels";
 export const metadata: Metadata = {
   title: "Co-packers by state",
   description: "Browse small-batch and pilot-run US co-packers and food innovation centers by state.",
+  alternates: { canonical: "/states" },
 };
 
 export default function StatesPage() {

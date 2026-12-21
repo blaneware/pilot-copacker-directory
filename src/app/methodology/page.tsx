@@ -4,6 +4,7 @@ import { getCatalog } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "How listings are verified",
   description: "How this directory records co-packers, minimums, certifications, and last-verified dates.",
+  alternates: { canonical: "/methodology" },
 };
 
 export default function MethodologyPage() {

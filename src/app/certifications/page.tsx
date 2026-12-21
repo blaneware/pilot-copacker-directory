@@ -7,6 +7,7 @@ import { CERT_IDS } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Co-packers by certification",
   description: "Browse directory listings by certifications stated in reviewed sources.",
+  alternates: { canonical: "/certifications" },
 };
 
 export default function CertificationsPage() {

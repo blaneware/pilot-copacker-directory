@@ -4,6 +4,7 @@ import { InquiryForm } from "@/components/InquiryForm";
 export const metadata: Metadata = {
   title: "List your facility",
   description: "Ask to add a US co-packer or food innovation center, or request featured placement.",
+  alternates: { canonical: "/list-your-facility" },
 };
 
 export default function ListFacilityPage() {

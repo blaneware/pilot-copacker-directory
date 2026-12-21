@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import { DirectoryExplorer } from "@/components/DirectoryExplorer";
 import { ShopifyModule } from "@/components/ShopifyModule";
 import { getFacilities, getSite } from "@/lib/catalog";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   const site = getSite();

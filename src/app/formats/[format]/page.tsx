@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${label} co-packers`,
     description: `Small-batch and pilot-run US co-packers and food innovation centers for ${label.toLowerCase()}.`,
+    alternates: { canonical: `/formats/${format}` },
   };
 }
 

@@ -5,6 +5,7 @@ import { getFacility } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Request a pilot-run intro",
   description: "Ask the directory to review a pilot-run introduction for a small food, beverage, or CPG brand.",
+  alternates: { canonical: "/request-intro" },
 };
 
 type Props = { searchParams: Promise<{ facility?: string }> };
