@@ -141,7 +141,7 @@ export default async function FacilityPage({ params }: Props) {
             </Link>
           </div>
           <div style={{ height: 16 }} />
-          <ShopifyModule />
+          <ShopifyModule variant="facility" />
         </div>
       </div>
     </article>
