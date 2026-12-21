@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${facility.name} in ${facility.city}, ${facility.state}`,
     description: `${facility.summary} MOQ: ${facility.moq.display}. Last verified ${facility.lastVerified}.`,
+    alternates: { canonical: `/facilities/${facility.slug}` },
   };
 }
 

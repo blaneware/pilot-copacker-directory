@@ -115,5 +115,5 @@ export function listedStates(): { code: string; slug: string; count: number }[] 
 export function siteUrl(): string {
   const configured = site.siteUrl.trim() || process.env.SITE_URL?.trim() || "";
   if (configured) return configured.replace(/\/$/, "");
-  return "http://localhost:43147";
+  return "https://pilot-run.apps.grok.bot";
 }

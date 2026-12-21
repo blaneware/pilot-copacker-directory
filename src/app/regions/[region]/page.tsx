@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${REGION_LABELS[region as RegionId]} co-packers`,
     description: `Small-batch and pilot-run co-packers and food innovation centers in the ${REGION_LABELS[region as RegionId]}.`,
+    alternates: { canonical: `/regions/${region}` },
   };
 }
 

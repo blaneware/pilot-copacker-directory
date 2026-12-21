@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${label} co-packers`,
     description: `Directory facilities whose reviewed sources state ${label} for the plant or production.`,
+    alternates: { canonical: `/certifications/${cert}` },
   };
 }
 
