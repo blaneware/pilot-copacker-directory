@@ -185,6 +185,16 @@ input, select, textarea {
   border: 1px solid var(--line);
   padding: 18px;
 }
+.shopify-home { padding-bottom: 48px; }
+.shopify-module h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+.shopify-module p { margin: 0 0 14px; }
+.shopify-module .fine { margin: 12px 0 0; }
+.shopify-module-compact h2 { font-size: 22px; }
 .facts { display: grid; gap: 14px; margin: 20px 0; }
 .facts div { border-top: 1px solid var(--line); padding-top: 10px; }
 .facts dt { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }

@@ -17,8 +17,8 @@ export default function HomePage() {
       </section>
       <div className="wrap">
         <DirectoryExplorer facilities={facilities} />
-        <div style={{ paddingBottom: 48 }}>
-          <ShopifyModule />
+        <div className="shopify-home">
+          <ShopifyModule variant="home" />
         </div>
       </div>
     </>

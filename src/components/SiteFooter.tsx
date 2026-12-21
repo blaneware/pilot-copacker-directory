@@ -20,6 +20,9 @@ export function SiteFooter() {
           <Link href="/moq">Browse by MOQ</Link>
           <Link href="/certifications">Browse by certification</Link>
           <Link href="/list-your-facility">List your facility</Link>
+          <a href="mailto:bwareracing@gmail.com?subject=Pilot%20Run%20Featured%20Listing">
+            Get Featured / Partner With Us
+          </a>
         </div>
         <p className="fine">
           Data file updated {site.dataUpdated}. Listings are compiled from public facility pages and
