@@ -3,11 +3,17 @@ import Link from "next/link";
 import { facilitiesWithMoq } from "@/lib/catalog";
 import { MOQ_LABELS } from "@/lib/labels";
 import { MOQ_TIER_IDS } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "Co-packers by minimum order",
   description: "Browse co-packers by published minimum order tier, including pilot runs.",
   alternates: { canonical: "/moq" },
+  ...pageSocial({
+    title: "Co-packers by minimum order",
+    description: "Browse co-packers by published minimum order tier, including pilot runs.",
+    path: "/moq",
+  }),
 };
 
 export default function MoqIndexPage() {

@@ -2,11 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { listedStates } from "@/lib/catalog";
 import { STATE_NAMES } from "@/lib/labels";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "Co-packers by state",
   description: "Browse small-batch and pilot-run US co-packers and food innovation centers by state.",
   alternates: { canonical: "/states" },
+  ...pageSocial({
+    title: "Co-packers by state",
+    description: "Browse small-batch and pilot-run US co-packers and food innovation centers by state.",
+    path: "/states",
+  }),
 };
 
 export default function StatesPage() {

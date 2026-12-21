@@ -4,6 +4,7 @@ import { LandingPage } from "@/components/LandingPage";
 import { facilitiesWithFormat } from "@/lib/catalog";
 import { FORMAT_LABELS } from "@/lib/labels";
 import { FORMAT_IDS, type FormatId } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 type Props = { params: Promise<{ format: string }> };
 
@@ -15,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { format } = await params;
   if (!FORMAT_IDS.includes(format as FormatId)) return { title: "Format not found" };
   const label = FORMAT_LABELS[format as FormatId];
+  const title = `${label} co-packers`;
+  const description = `Small-batch and pilot-run US co-packers and food innovation centers for ${label.toLowerCase()}.`;
   return {
-    title: `${label} co-packers`,
-    description: `Small-batch and pilot-run US co-packers and food innovation centers for ${label.toLowerCase()}.`,
+    title,
+    description,
     alternates: { canonical: `/formats/${format}` },
+    ...pageSocial({ title, description, path: `/formats/${format}` }),
   };
 }
 

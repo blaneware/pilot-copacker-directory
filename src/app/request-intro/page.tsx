@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/InquiryForm";
 import { getFacility } from "@/lib/catalog";
+import { pageSocial } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "Request a pilot-run intro",
   description: "Ask the directory to review a pilot-run introduction for a small food, beverage, or CPG brand.",
   alternates: { canonical: "/request-intro" },
+  ...pageSocial({
+    title: "Request a pilot-run intro",
+    description: "Ask the directory to review a pilot-run introduction for a small food, beverage, or CPG brand.",
+    path: "/request-intro",
+  }),
 };
 
 type Props = { searchParams: Promise<{ facility?: string }> };

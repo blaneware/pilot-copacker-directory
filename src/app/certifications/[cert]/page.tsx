@@ -4,6 +4,7 @@ import { LandingPage } from "@/components/LandingPage";
 import { facilitiesWithCert } from "@/lib/catalog";
 import { CERT_LABELS } from "@/lib/labels";
 import { CERT_IDS, type CertId } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 type Props = { params: Promise<{ cert: string }> };
 
@@ -15,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { cert } = await params;
   if (!CERT_IDS.includes(cert as CertId)) return { title: "Certification not found" };
   const label = CERT_LABELS[cert as CertId];
+  const title = `${label} co-packers`;
+  const description = `Directory facilities whose reviewed sources state ${label} for the plant or production.`;
   return {
-    title: `${label} co-packers`,
-    description: `Directory facilities whose reviewed sources state ${label} for the plant or production.`,
+    title,
+    description,
     alternates: { canonical: `/certifications/${cert}` },
+    ...pageSocial({ title, description, path: `/certifications/${cert}` }),
   };
 }
 

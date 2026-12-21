@@ -2,9 +2,17 @@ import type { Metadata } from "next";
 import { DirectoryExplorer } from "@/components/DirectoryExplorer";
 import { ShopifyModule } from "@/components/ShopifyModule";
 import { getFacilities, getSite } from "@/lib/catalog";
+import { pageSocial } from "@/lib/social";
+
+const site = getSite();
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+  ...pageSocial({
+    title: `${site.name} · Small-batch US co-packers`,
+    description: site.description,
+    path: "/",
+  }),
 };
 
 export default function HomePage() {

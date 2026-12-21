@@ -4,6 +4,7 @@ import { LandingPage } from "@/components/LandingPage";
 import { facilitiesWithMoq } from "@/lib/catalog";
 import { MOQ_LABELS } from "@/lib/labels";
 import { MOQ_TIER_IDS, type MoqTierId } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 type Props = { params: Promise<{ tier: string }> };
 
@@ -15,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tier } = await params;
   if (!MOQ_TIER_IDS.includes(tier as MoqTierId)) return { title: "MOQ tier not found" };
   const label = MOQ_LABELS[tier as MoqTierId];
+  const title = `${label} co-packers`;
+  const description = `US co-packers and pilot facilities matching ${label.toLowerCase()}, based on published figures only.`;
   return {
-    title: `${label} co-packers`,
-    description: `US co-packers and pilot facilities matching ${label.toLowerCase()}, based on published figures only.`,
+    title,
+    description,
     alternates: { canonical: `/moq/${tier}` },
+    ...pageSocial({ title, description, path: `/moq/${tier}` }),
   };
 }
 

@@ -4,6 +4,7 @@ import { LandingPage } from "@/components/LandingPage";
 import { facilitiesInRegion } from "@/lib/catalog";
 import { REGION_LABELS } from "@/lib/labels";
 import { REGION_IDS, type RegionId } from "@/lib/types";
+import { pageSocial } from "@/lib/social";
 
 type Props = { params: Promise<{ region: string }> };
 
@@ -14,10 +15,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { region } = await params;
   if (!REGION_IDS.includes(region as RegionId)) return { title: "Region not found" };
+  const title = `${REGION_LABELS[region as RegionId]} co-packers`;
+  const description = `Small-batch and pilot-run co-packers and food innovation centers in the ${REGION_LABELS[region as RegionId]}.`;
   return {
-    title: `${REGION_LABELS[region as RegionId]} co-packers`,
-    description: `Small-batch and pilot-run co-packers and food innovation centers in the ${REGION_LABELS[region as RegionId]}.`,
+    title,
+    description,
     alternates: { canonical: `/regions/${region}` },
+    ...pageSocial({ title, description, path: `/regions/${region}` }),
   };
 }
 

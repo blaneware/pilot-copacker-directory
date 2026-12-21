@@ -2,22 +2,24 @@ import type { Metadata } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getSite, siteUrl } from "@/lib/catalog";
+import { pageSocial } from "@/lib/social";
 import "./globals.css";
 
 const site = getSite();
+const defaultTitle = `${site.name} · Small-batch US co-packers`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: `${site.name} · Small-batch US co-packers`,
+    default: defaultTitle,
     template: `%s · ${site.name}`,
   },
   description: site.description,
-  openGraph: {
-    title: `${site.name} · Small-batch US co-packers`,
+  ...pageSocial({
+    title: defaultTitle,
     description: site.description,
-    type: "website",
-  },
+    path: "/",
+  }),
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
