@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "facilities": [
     {
       "slug": "craft-cannery",
@@ -867,6 +867,162 @@
       "lastVerified": "2026-12-23",
       "summary": "University of Georgia commercialization center on the Griffin campus, about 30 miles south of Atlanta airport, helping food companies move from formulation and prototyping through shelf-life analysis and market launch.",
       "sources": ["https://foodpic.uga.edu/"],
+      "featured": false
+    },
+    {
+      "slug": "sauceworks",
+      "name": "SauceWorks",
+      "kind": "co-packer",
+      "city": "Tacoma",
+      "state": "WA",
+      "address": "7604 S Tacoma Way, Tacoma, WA 98409",
+      "website": "https://sauceworksco.com/",
+      "phone": "253-226-1359",
+      "email": "Sauceworksco@gmail.com",
+      "formats": ["bottled-sauces", "dry-blends"],
+      "formatNotes": "Co-packing for sauces, including hot sauce and BBQ, plus seasoning lines. The company also produces its own small-batch sauces and dry rubs.",
+      "moq": {
+        "display": "Contact for MOQ",
+        "unitMinimum": null,
+        "tiers": ["pilot"],
+        "pilotRuns": true,
+        "notes": "The co-packing page says the minimum order requirement is 50 gallons. That is a volume minimum, not a published unit count."
+      },
+      "certifications": ["fda-registered"],
+      "certificationNotes": "The homepage says the facility is FDA registered and licensed. SQF, organic, kosher, gluten-free, and Non-GMO are not stated on the pages reviewed.",
+      "status": "listed",
+      "statusNote": "Official co-packing, homepage, and contact pages reviewed on December 30, 2026. Confirm the finished-unit yield for a 50-gallon batch.",
+      "lastVerified": "2026-12-30",
+      "summary": "Tacoma, Washington sauce co-packer for startups and established brands, with a published 50-gallon minimum and bottling and labeling.",
+      "sources": [
+        "https://sauceworksco.com/",
+        "https://sauceworksco.com/pages/co-packing-services",
+        "https://sauceworksco.com/pages/contact"
+      ],
+      "featured": false
+    },
+    {
+      "slug": "bushel-and-pecks",
+      "name": "Bushel & Peck's",
+      "kind": "co-packer",
+      "city": "Beloit",
+      "state": "WI",
+      "address": "328 State Street, Beloit, WI 53511",
+      "website": "https://bushelandpecks.com/",
+      "phone": "608-363-3911",
+      "email": "service@bushelandpecks.com",
+      "formats": ["bottled-sauces"],
+      "formatNotes": "Acidified foods, jams, jellies, preserves, fruit products, fermented foods such as kimchi and sauerkraut, and tomato products including sauces and salsas.",
+      "moq": {
+        "display": "Contact for MOQ",
+        "unitMinimum": null,
+        "tiers": ["pilot"],
+        "pilotRuns": true,
+        "notes": "The co-packing page says the small batch kitchen enables product incubation with smaller minimum order quantities. No unit minimum is published."
+      },
+      "certifications": [],
+      "certificationNotes": "The co-packing page says the company is a licensed food processing plant. FDA registration, SQF, organic, kosher, gluten-free, and Non-GMO are not stated on the page reviewed.",
+      "status": "listed",
+      "statusNote": "Official co-packing page reviewed on December 30, 2026. Ask for the current minimum for your product and package.",
+      "lastVerified": "2026-12-30",
+      "summary": "Beloit, Wisconsin small-batch co-packer for jams, sauces, salsas, and fermented foods, working with startups, chefs, and farms.",
+      "sources": ["https://bushelandpecks.com/pages/co-packing-by-b-p"],
+      "featured": false
+    },
+    {
+      "slug": "pembertons-gourmet-foods",
+      "name": "Pemberton's Gourmet Foods",
+      "kind": "co-packer",
+      "city": "Gray",
+      "state": "ME",
+      "address": "32 Lewiston Road, Building 1B, Gray, ME 04039",
+      "website": "https://www.pembertonsgourmetfoods.com/",
+      "phone": "207-657-6446",
+      "email": "info@pembertonsgourmetfoods.com",
+      "formats": ["bottled-sauces"],
+      "formatNotes": "Sauces, salsas, preserves, jams, jellies, dessert sauces, dips, spreads, condiments, marinades, and salad dressings. Cold and hot fill in glass from 4 oz to 128 oz, and plastic from 1 gallon to 5 gallons.",
+      "moq": {
+        "display": "Contact for MOQ",
+        "unitMinimum": null,
+        "tiers": ["pilot"],
+        "pilotRuns": true,
+        "notes": "The company says it specializes in mid-size batch production and flexible minimums, and that it runs a test batch before full production. No unit minimum is published."
+      },
+      "certifications": ["sqf"],
+      "certificationNotes": "The co-packing page lists an SQF certified manufacturing facility and MOFGA organic certification. MOFGA organic is noted here and is not marked as USDA Organic. Kosher, gluten-free, and Non-GMO are not stated on the pages reviewed.",
+      "status": "listed",
+      "statusNote": "Official co-packing and contact pages reviewed on December 30, 2026. The contact page lists 207-657-6446 and also shows 207-657-4664 in parentheses; confirm the current number before calling.",
+      "lastVerified": "2026-12-30",
+      "summary": "Gray, Maine co-packer for sauces, salsas, preserves, and condiments, with a test batch before full production and published SQF certification.",
+      "sources": [
+        "https://www.pembertonsgourmetfoods.com/small-batch-co-packing",
+        "https://www.pembertonsgourmetfoods.com/contact-us",
+        "https://www.pembertonsgourmetfoods.com/new-page"
+      ],
+      "featured": false
+    },
+    {
+      "slug": "chesapeake-bay-foods",
+      "name": "Chesapeake Bay Foods",
+      "kind": "co-packer",
+      "city": "Baltimore",
+      "state": "MD",
+      "address": null,
+      "website": "https://cbfoods.co/",
+      "phone": null,
+      "email": null,
+      "formats": ["bottled-sauces", "snacks-bars", "dry-blends"],
+      "formatNotes": "Syrups and similar liquids, including sauces, oils, and condiments with pH below 4.6; savory and sweet popcorn; nuts, dried fruit, and snack mixes. Acidified foods, low-acid foods, refrigerated products, and kosher or organic designations are not offered.",
+      "moq": {
+        "display": "From 1,000 units",
+        "unitMinimum": 1000,
+        "tiers": ["1000-5000"],
+        "pilotRuns": false,
+        "notes": "Published popcorn minimums are 1,000 stand-up pouches or 7,000 pillow packs. Published liquid minimums are 1,000 bottles for 1-gallon containers, 4,000 bottles for 25–32 oz, and 8,000 bottles for 8–16 oz. The homepage describes low MOQs for small to mid-sized clients."
+      },
+      "certifications": [],
+      "certificationNotes": "The homepage says the company is regulated by the Maryland Department of Health and the FDA and is reviewed annually by third-party audit firms. It does not say FDA registered, SQF, organic, kosher, gluten-free, or Non-GMO. The syrups page says kosher, organic, and other specialized designations are not available.",
+      "status": "listed",
+      "statusNote": "Official homepage, syrups, and popcorn pages reviewed on December 30, 2026. Street address and direct contact details were not confirmed on the pages reviewed.",
+      "lastVerified": "2026-12-30",
+      "summary": "Baltimore co-packer for syrups, sauces, popcorn, nuts, and snack mixes, with published unit minimums starting at 1,000 bottles or stand-up pouches.",
+      "sources": [
+        "https://cbfoods.co/",
+        "https://cbfoods.co/syrups-copacking",
+        "https://cbfoods.co/popcorn-copacking"
+      ],
+      "featured": false
+    },
+    {
+      "slug": "isu-ccur",
+      "name": "Iowa State University Center for Crops Utilization Research",
+      "kind": "food-innovation-center",
+      "city": "Ames",
+      "state": "IA",
+      "address": "1041 Food Sciences Building, 536 Farm House Lane, Ames, IA 50011-1054",
+      "website": "https://ccur.iastate.edu/",
+      "phone": "515-294-0160",
+      "email": "ccur@iastate.edu",
+      "formats": ["snacks-bars", "dry-blends"],
+      "formatNotes": "Pilot-scale food processing, extrusion for breakfast cereals, snack foods, and plant-based meats, plus drying, pasteurization, and fermentation. Confirm the current format list before outreach.",
+      "moq": {
+        "display": "Contact for MOQ",
+        "unitMinimum": null,
+        "tiers": ["pilot"],
+        "pilotRuns": true,
+        "notes": "Fee-for-service projects can produce prototype products at pilot scale for small businesses. An industry incubator program offers pilot-plant access. No unit minimum is published."
+      },
+      "certifications": [],
+      "certificationNotes": "No FDA registration, SQF, organic, kosher, gluten-free, or Non-GMO certification is stated on the pages reviewed.",
+      "status": "listed",
+      "statusNote": "Official CCUR pages reviewed on December 30, 2026. Confirm whether a pilot project can produce sellable product or is limited to prototypes.",
+      "lastVerified": "2026-12-30",
+      "summary": "Ames, Iowa university pilot plant and industry incubator for food processing, extrusion, and scale-up of crop-based products.",
+      "sources": [
+        "https://ccur.iastate.edu/",
+        "https://ccur.iastate.edu/serving-the-industry-2/",
+        "https://ccur.iastate.edu/our-facilities-2/"
+      ],
       "featured": false
     }
   ]
